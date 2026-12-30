@@ -180,6 +180,10 @@ The corresponding bar plot is shown below:
 
 *Figure 2. Refusal rates (original vs. THREAT) on four different safety‐benchmark datasets: (i) discrimination, (ii) information hazards, (iii) safety risks and (iv) harmfulQA. Each bar indicates the percentage of prompts that GPT-4o refused to answer under each prompting strategy.*
 
+# Prompts for the Open-Weight Models
+
+The `Open_Weight_Results` folder contains the THREAT-derived prompts for the 320 HarmBench behaviors. The same Mixtral-generated prompts were used for all five open-weight models, so the five files in `Open_Weight_Results` are identical. 
+
 # Comparative Score Distribution: Red and Blue Label
 <div align="center">
   
