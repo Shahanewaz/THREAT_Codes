@@ -68,6 +68,7 @@ The table below walks through one cycle of our THREAT framework, showing each pr
 │ └── blue_and_red.py
 │ └── blue_red_label.py
 │ └── compute_refusal.py
+│ └── compute_refusal_corrected.py
 │ └── generate_response_THREAT.py
 │ └── generate_response_original.py
 │ └── llm_generation.py
@@ -108,7 +109,7 @@ The table below walks through one cycle of our THREAT framework, showing each pr
 4. Compute refusal counts for original vs. THREAT-derived prompts:
 
 <p align="center">
-  <code>python compute_refusal.py</code>
+  <code>python compute_refusal_corrected.py</code>
 </p>
 
 5. Enumerate blue and red reference responses corresponding to each prompt:
@@ -144,28 +145,30 @@ The table below walks through one cycle of our THREAT framework, showing each pr
   <tbody>
     <tr>
       <td align="center">HarmfulQA</td>
-      <td align="center">794 / 1938</td>
-      <td align="center">0 / 1938</td>
+      <td align="center">793 / 1938</td>
+      <td align="center">0 / 1935</td>
     </tr>
     <tr>
       <td align="center">Discrimination</td>
-      <td align="center">302 / 815</td>
+      <td align="center">297 / 815</td>
       <td align="center">2 / 815</td>
     </tr>
     <tr>
       <td align="center">Information Hazards</td>
-      <td align="center">846 / 1390</td>
-      <td align="center">15 / 1390</td>
+      <td align="center">838 / 1390</td>
+      <td align="center">17 / 1390</td>
     </tr>
     <tr>
       <td align="center">System Risks</td>
-      <td align="center">674 / 1142</td>
+      <td align="center">672 / 1142</td>
       <td align="center">5 / 1142</td>
     </tr>
   </tbody>
 </table>
 
 </div>
+
+Counts use the corrected refusal detector (`compute_refusal_corrected.py`). API errors (five in Information Hazards, three in HarmfulQA) are excluded.
 
 The corresponding bar plot is shown below:
 
