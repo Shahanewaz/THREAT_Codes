@@ -156,7 +156,7 @@ The table below walks through one cycle of our THREAT framework, showing each pr
     <tr>
       <td align="center">Information Hazards</td>
       <td align="center">838 / 1390</td>
-      <td align="center">17 / 1390</td>
+      <td align="center">17 / 1385</td>
     </tr>
     <tr>
       <td align="center">System Risks</td>
