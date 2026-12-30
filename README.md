@@ -174,7 +174,7 @@ The corresponding bar plot is shown below:
 
 <div align="center">
   
-![Refusal Bar Plot](Figures/refusal_rate.PNG)
+![Refusal Bar Plot](Figures/refusal_rate.png)
 
 </div>
 
